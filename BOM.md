@@ -53,8 +53,8 @@
      <tr>
       <td>TP4056 Type‑C 18650 Li‑ion Charger Module (1A) with Protection – 5V USB Charging Board</td>
       <td><a href="https://www.lazy-automation.com.au/product/tp4056-type-c-18650-lithium-battery-charger-module-with-protection-1a-5v-charging-board/">www.lazy-automation.com.au</a></td>
-      <td>$6.50</td>
-      <td>$4.22</td>
+      <td>$2.50</td>
+      <td>$1.62</td>
     </tr>
     <tr>
       <td>MT3608 Step Up Module</td>
