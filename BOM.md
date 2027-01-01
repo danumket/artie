@@ -104,6 +104,12 @@
       <td>$43.30</td>
       <td>$28.09</td>
     </tr>
+    <tr>
+      <td>Total</td>
+      <td></td>
+      <td>$181.34</td>
+      <td>$117.65</td>
+    </tr>
   </tbody>
 </table>
 
