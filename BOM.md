@@ -34,9 +34,9 @@
     </tr>
     <tr>
       <td>MG90S Metal Gear Servo 180° x 2</td>
-      <td><a href="https://zaitronics.com.au/products/mg90s-metal-gear-servo">zaitronics.com.au</a></td>
-      <td>$9.00</td>
-      <td>$5.84</td>
+      <td><a href="https://rapidroboticsaustralia.com.au/products/mg90s-metal-gear-micro-servo?variant=41063302529135&country=AU&currency=AUD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic">rapidroboticsaustralia.com.au</a></td>
+      <td>$17.90</td>
+      <td>$11.61</td>
     </tr>
      <tr>
       <td>3W 4 Ohm Mono Enclosed Speaker</td>
@@ -52,9 +52,9 @@
     </tr>
      <tr>
       <td>TP4056 Type‑C 18650 Li‑ion Charger Module (1A) with Protection – 5V USB Charging Board</td>
-      <td><a href="https://www.lazy-automation.com.au/product/tp4056-type-c-18650-lithium-battery-charger-module-with-protection-1a-5v-charging-board/">www.lazy-automation.com.au</a></td>
-      <td>$2.50</td>
-      <td>$1.62</td>
+      <td><a href="https://www.amazon.com.au/Lithium-Battery-Charging-Protection-Functions/dp/B0G1H5D9QJ?s=bazaar">www.amazon.com.au</a></td>
+      <td>$3.43</td>
+      <td>$2.23</td>
     </tr>
     <tr>
       <td>MT3608 Step Up Module</td>
@@ -93,10 +93,16 @@
       <td>$5.83</td>
     </tr>
      <tr>
-      <td>M3x4mm Brass Heat-Set Threaded Inserts</td>
+      <td>Self-Adhesive Clear Silicone Rubber Feet 10x3mm</td>
       <td><a href="https://www.amazon.com.au/Buffers-Self-Adhesive-Transparent-Protective-Cabinets/dp/B0DFYNTB6F?source=ps-sl-shoppingads-lpcontext&psc=1&smid=AAI5RDB31EVOW">www.amazon.com.au</a></td>
       <td>$7.27</td>
       <td>$4.72</td>
+    </tr>
+     <tr>
+      <td>Shipping Expenses</td>
+      <td></td>
+      <td>$43.30</td>
+      <td>$28.09</td>
     </tr>
   </tbody>
 </table>
