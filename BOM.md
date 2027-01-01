@@ -11,8 +11,8 @@
     <tr>
       <td>ESP32-S3 CAM OV2640</td>
       <td><a href="https://www.lazy-automation.com.au/product/esp32-s3-cam-development-board-n16r8-ov2640-ov3660-or-ov5640-camera-wifi-ble-5-16mb-flash-8mb-psram/?attribute_Camera=OV2640">www.lazy-automation.com.au</a></td>
-      <td>$24.95</td>
-      <td>$16.19</td>
+      <td>$26.47</td>
+      <td>$17.17</td>
     </tr>
     <tr>
       <td>VL53L0X ToF Breakout</td>
